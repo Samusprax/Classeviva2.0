@@ -125,7 +125,7 @@ data class Grade(
     val evtDate: String? = null,
     val decimalValue: Double? = null,
     val displayValue: String? = null,
-    val displaPos: Int? = null,
+    val displayPos: Int? = null,
     val notesForFamily: String? = null,
     val color: String? = null,
     val canceled: Boolean? = null,
